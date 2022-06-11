@@ -1,0 +1,1 @@
+[![Test and build](https://github.com/github/backup-utils/actions/workflows/main.yml/badge.svg)](https://github.com/github/backup-utils/actions/workflows/main.yml)
